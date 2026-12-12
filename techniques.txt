@@ -1,0 +1,34 @@
+Wide shot|Framing|isolation loneliness alone empty city distance freedom scale|Make the character small relative to the environment.
+Close-up|Framing|intimacy affection grief sadness vulnerability facial expression|Draw attention to subtle facial expressions and internal emotion.
+Extreme close-up|Framing|panic anxiety fear detail tension discomfort|Isolate a tiny detail to intensify attention and tension.
+Medium shot|Framing|conversation dialogue casual natural relationship|Balance body language with facial expression.
+Two-shot|Framing|romance friendship conversation connection relationship|Frame both characters together to emphasize their relationship.
+Extreme wide shot|Framing|awe landscape epic scale insignificance vast wilderness|Emphasize the scale of the world relative to the subject.
+Over-the-shoulder|Framing|argument dialogue confrontation conversation perspective|Anchor the exchange in the viewpoint of a participant.
+Point-of-view shot|Framing|subjective fear discovery suspense perspective|Let the audience experience what the character sees.
+Low-key lighting|Lighting|night darkness isolation fear horror suspense unsettling mystery|Use selective illumination and shadows to create uncertainty.
+High-key lighting|Lighting|joy cheerful comedy bright happiness optimism|Use even bright illumination for an open, upbeat feeling.
+Soft lighting|Lighting|romance tenderness intimacy gentle warmth affection|Soften shadows to create a delicate, intimate atmosphere.
+Hard lighting|Lighting|anger harsh conflict interrogation tension hostility|Use defined shadows to emphasize harshness or conflict.
+Backlighting|Lighting|mystery silhouette farewell memory dream|Separate the subject from the background or obscure details.
+Practical lighting|Lighting|realism domestic night natural everyday lamp|Motivate illumination using visible sources within the scene.
+Cool lighting|Lighting|loneliness isolation cold sadness grief detached night|Introduce cool tones to support emotional distance.
+Warm lighting|Lighting|nostalgia comfort home love romance happiness|Use warm tones to suggest comfort or affection.
+Negative space|Composition|alone isolation emptiness loneliness alienation empty city distance|Leave open space around the subject to emphasize disconnection.
+Centered composition|Composition|control order symmetry stillness ritual|Place the subject centrally to convey order or deliberate stillness.
+Asymmetrical composition|Composition|unease imbalance anxiety uncertainty instability|Shift visual weight away from the center to create imbalance.
+Leading lines|Composition|journey movement destination anticipation direction|Guide the eye toward a subject or destination.
+Frame within a frame|Composition|trapped confinement claustrophobic prison window doorway|Use surrounding shapes to suggest enclosure or separation.
+Shallow depth of field|Composition|intimacy focus memory vulnerability distraction|Separate the subject from surrounding details through selective focus.
+Deep focus|Composition|environment relationships complexity discovery multiple subjects|Keep foreground and background legible to connect story elements.
+Obstructed framing|Composition|surveillance secrecy hiding suspicion voyeurism|Partially obscure the view to suggest secrecy or observation.
+Low angle|Angle|power dominance authority triumph intimidating|Look upward to emphasize perceived power or scale.
+High angle|Angle|helpless vulnerability weakness defeat small frightened|Look down to suggest vulnerability or reduced power.
+Dutch angle|Angle|disorientation chaos anxiety instability horror|Tilt the horizon to introduce visual unease.
+Eye-level angle|Angle|equality honesty realism conversation neutral|Keep the viewpoint at eye level for a grounded perspective.
+Slow push-in|Movement|realization revelation tension emotional discovery intimacy|Move gradually closer to intensify attention on a character.
+Handheld camera|Movement|chaos panic action urgency running documentary|Use controlled irregular motion to suggest immediacy.
+Tracking shot|Movement|journey pursuit walking running movement freedom|Follow the subject through the environment to sustain movement.
+Static shot|Movement|stillness grief waiting loneliness contemplation restraint|Hold the frame to give the audience time to observe.
+Slow pull-back|Movement|farewell isolation loss distance revelation alone|Reveal surrounding space as the subject becomes smaller in frame.
+Whip pan|Movement|surprise action speed chaos sudden energy|Shift attention rapidly to create energetic transitions.

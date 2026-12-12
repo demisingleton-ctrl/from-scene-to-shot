@@ -1,0 +1,21 @@
+scene,expected possibilities,actual recommendations,matching recommendations,at least one match
+"A character walks alone through an empty city at night, feeling isolated.",Cool lighting; Low-key lighting; Negative space; Slow pull-back; Wide shot,Wide shot; Negative space; Practical lighting,2,True
+A tender romantic conversation full of affection,Close-up; Soft lighting; Two-shot; Warm lighting,Soft lighting; Two-shot; Eye-level angle,2,True
+A frightened character feels helpless in a prison doorway,Frame within a frame; High angle; Low-key lighting,High angle; Frame within a frame; Wide shot,2,True
+"A frantic chase through the streets, running in panic",Extreme close-up; Handheld camera; Tracking shot; Whip pan,Handheld camera; Extreme close-up,2,True
+A cheerful bright comedy scene about happiness,High-key lighting; Warm lighting,High-key lighting,1,True
+An intimidating authority figure displays dominance and power,Hard lighting; Low angle,Low angle,1,True
+A landscape inspires awe at the vast scale of wilderness,Extreme wide shot; Wide shot,Extreme wide shot; Low angle,1,True
+Two friends share a casual everyday dialogue,Eye-level angle; Medium shot; Practical lighting; Two-shot,Medium shot; Practical lighting,2,True
+A secret surveillance scene with suspicion and hiding,Low-key lighting; Obstructed framing,Obstructed framing; Practical lighting,1,True
+A dreamlike farewell filled with loss and memory,Backlighting; Shallow depth of field; Slow pull-back,Slow pull-back; Backlighting; Shallow depth of field,3,True
+An angry confrontation during a harsh interrogation,Hard lighting; Low angle; Over-the-shoulder,Hard lighting; Over-the-shoulder,2,True
+A moment of sudden emotional realization and revelation,Close-up; Slow push-in,Slow push-in; Cool lighting,1,True
+A ritual emphasizes symmetry and order,Centered composition; Static shot,Centered composition,1,True
+A claustrophobic character is trapped in a narrow room,Extreme close-up; Frame within a frame,Frame within a frame; Wide shot; Slow push-in,1,True
+A grieving character sits in stillness and contemplation,Close-up; Cool lighting; Static shot,Static shot; Centered composition; Wide shot,1,True
+The protagonist experiences disorientation and visual chaos,Asymmetrical composition; Dutch angle; Handheld camera,Dutch angle; Handheld camera; Asymmetrical composition,3,True
+A journey toward a distant destination,Leading lines; Tracking shot; Wide shot,Leading lines; Tracking shot,2,True
+A warm nostalgic memory of home and comfort,Shallow depth of field; Soft lighting; Warm lighting,Warm lighting; Shallow depth of field,2,True
+The viewer discovers a threat from a subjective perspective,Low-key lighting; Point-of-view shot,Point-of-view shot; Eye-level angle,1,True
+A complex scene connects multiple subjects in the environment,Deep focus; Two-shot; Wide shot,Deep focus; Practical lighting; Wide shot,2,True

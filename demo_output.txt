@@ -1,0 +1,3 @@
+Wide shot (Framing, 0.185): Make the character small relative to the environment.
+Negative space (Composition, 0.117): Leave open space around the subject to emphasize disconnection.
+Practical lighting (Lighting, 0.095): Motivate illumination using visible sources within the scene.

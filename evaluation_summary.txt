@@ -1,0 +1,2 @@
+20/20 prompts had at least one expected technique; 33/45 returned suggestions matched the illustrative labels.
+These are developer-authored, non-independent smoke tests, not human ratings or validated accuracy.
